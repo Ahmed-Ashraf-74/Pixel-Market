@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelMarket-Account</title>  
+
+   
+
+<link rel="shortcut icon" href="./assets/PM LOGO.jpg" type="image/x-icon">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@400;600;700&display=swap" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<link rel="stylesheet" href="./style.css">
+
+
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+  <div class="container header-container" id="home">
+    <div class="logo"><strong>PixelMarket</strong></div>
+
+
+    <!-- Hamburger menu button -->
+    <div class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation" tabindex="0">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav class="Center-nav" id="navMenu">
+      <a href="index.html" target="_blank">Home</a>
+      <a href="index.html#products" target="_blank">Products</a>
+      <a href="about-contact.html" target="_blank">About Us</a>
+      <a href="about-contact.html#contact-us" target="_blank">Contact</a>
+      <a href="#" class="active">My Account</a>
+      <a href="#" class="buy-btn" >Buy Now</a>
+      <a href="#" class="cart-btn">Cart </a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#" class="buy-btn"><i class="fas fa-heart"></i> Favorites</a>
+      <a href="#" class="cart-btn">
+        <i class="fas fa-shopping-cart"></i> Cart
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<!-- My Account Section -->
+<section class="my-account-section">
+  <div class="container">
+    <h2 class="section-title">My Account</h2>
+    <p class="account-status-msg">You are not logged in. Please log in or create an account to continue.</p>
+
+    <div class="account-cards">
+      
+
+<!-- Login Card -->
+<div class="account-card">
+    <h3 class="card-title">Login</h3>
+    <p class="card-subtext">Already have an account? Log in below.</p>
+    <form class="account-form">
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="btn">Login</button>
+    </form>
+
+    <p class="or-text">or sign in with</p>
+    <div class="social-login">
+        <a href="#" class="social-icon google" title="Sign in with Google">
+            <i class="fab fa-google"></i>
+        </a>
+        <a href="#" class="social-icon facebook" title="Sign in with Facebook">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="#" class="social-icon apple" title="Sign in with Apple">
+            <i class="fab fa-apple"></i>
+        </a>
+    </div>
+</div>
+
+
+      <!-- Sign Up Card -->
+      <div class="account-card">
+        <h3 class="card-title">Create Account</h3>
+        <p class="card-subtext">Don't have an account yet? Create one now.</p>
+        <form class="account-form">
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email" required>
+          <input type="password" placeholder="Password" required>
+          <button type="submit" class="btn">Sign Up</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="container footer-container">
+    <div class="footer-column">
+      <h3 class="footer-logo">PixelMarket</h3>
+      <p class="footer-description">
+        Your go-to store for the latest in electronics. Quality, affordability, and fast delivery all in one place.
+      </p>
+    </div>
+
+    <div class="footer-column">
+      <h4 class="footer-title">Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="index.html" target="_blank">Home</a></li>
+        <li><a href="index.html#products" target="_blank">Products</a></li>
+        <li><a href="about-contact.html" target="_blank">About Us</a></li>
+        <li><a href="about-contact.html#contact-us" target="_blank">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4 class="footer-title">My Account</h4>
+      <ul class="footer-links">
+        <li><a href="account.html">Sign In</a></li>
+        <li><a href="#">My Cart</a></li>
+        <li><a href="#">Wishlist</a></li>
+        <li><a href="#">Orders</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4 class="footer-title">Contact</h4>
+    <ul class="footer-contact">
+      <li><i class="fas fa-envelope"></i> Email: AhmedAshrafHadid74</li>
+      <li><i class="fas fa-phone-alt"></i> Phone: +20 102 343 0002</li>
+      <li><i class="fas fa-map-marker-alt"></i> Address: Faisel Street, Giza, Egypt</li>
+    </ul>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Ahmed Ashraf. All rights reserved.</p>
+  </div>
+</footer>
+
+        <script src="./main.js"></script>
+</body>
+</html>

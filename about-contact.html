@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelMarket-About Us</title>  
+
+   
+
+<link rel="shortcut icon" href="./assets/PM LOGO.jpg" type="image/x-icon">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@400;600;700&display=swap" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<link rel="stylesheet" href="./style.css">
+
+
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+  <div class="container header-container" id="home">
+    <div class="logo"><strong>PixelMarket</strong></div>
+
+
+    <!-- Hamburger menu button -->
+    <div class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation" tabindex="0">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav class="Center-nav" id="navMenu">
+      <a href="index.html" target="_blank">Home</a>
+      <a href="index.html#products" target="_blank">Products</a>
+      <a href="#" class="active">About Us</a>
+      <a href="#contact-us">Contact</a>
+      <a href="account.html" target="_blank">My Account</a>
+      <a href="#" class="buy-btn" >Buy Now</a>
+      <a href="#" class="cart-btn">Cart </a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#" class="buy-btn"><i class="fas fa-heart"></i> Favorites</a>
+      <a href="#" class="cart-btn">
+        <i class="fas fa-shopping-cart"></i> Cart
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<!-- About Us Section -->
+<section id="about-us" class="about-us-section">
+  <div class="about-us-container">
+    <h1 class="about-us-title">About PixelMarket</h1>
+    <p class="about-us-description">
+      PixelMarket is your go-to store for the latest in electronics. We provide quality products, unbeatable prices, and fast delivery to ensure you get the best shopping experience possible. Our commitment to customer satisfaction and continuous improvement sets us apart in the market.
+    </p>
+    <a href="index.html#products" class="btn about-us-btn">Shop Now</a>
+  </div>
+
+
+  <!-- Values, Vision, Why Choose Us -->
+  <div class="info-section">
+    <div class="info-block">
+      <h2>Our Values</h2>
+      <ul>
+        <li>Quality products you can trust</li>
+        <li>Transparency in every transaction</li>
+        <li>Innovation that drives us forward</li>
+        <li>Exceptional customer service</li>
+      </ul>
+    </div>
+
+    <div class="info-block">
+      <h2>Our Vision</h2>
+      <p>To be the leading electronics retailer recognized for quality, customer satisfaction, and innovation, expanding our reach while maintaining trust and excellence.</p>
+    </div>
+
+    <div class="info-block">
+      <h2>Why Choose Us?</h2>
+      <ul>
+        <li>Fast and reliable delivery</li>
+        <li>Wide range of latest products</li>
+        <li>Competitive prices and special offers</li>
+        <li>Genuine products with expert support</li>
+      </ul>
+    </div>
+  </div>
+
+
+  <!-- Map & Address -->
+  <div class="map-section">
+    <h2>Our Location</h2>
+    <p>23 Faisel Street, Giza, Egypt</p>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3456.7895369710055!2d31.188123315046323!3d30.01305418188252!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145841f702dc7f3b%3A0x8dbf10e3b2bdf2c8!2sGiza%2C%20Egypt!5e0!3m2!1sen!2sus!4v1691226864744!5m2!1sen!2sus"
+      width="100%" height="370" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+
+
+<!-- Contact Us Section -->
+<section id="contact-us" class="contact-section">
+  <div class="contact-container">
+    <h1 class="contact-title">Contact Us</h1>
+    <p class="contact-description">
+      Have questions? We’re here to help! Please fill out the form below and we will get back to you shortly.
+    </p>
+
+    <div class="form-wrapper">
+      <form id="contactForm" class="contact-form" action="#" method="post" novalidate>
+        <label for="name" class="form-label">Name</label>
+        <input type="text" id="name" name="name" class="form-input" placeholder="Your Name" required>
+
+        <label for="email" class="form-label">Email</label>
+        <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required>
+
+        <label for="message" class="form-label">Message</label>
+        <textarea id="message" name="message" class="form-textarea" rows="5" placeholder="Write your message here..." required></textarea>
+
+        <button type="submit" class="submit-btn full-width-btn">Send Message</button>
+
+        <p id="successMessage" style="display:none; color: #1a1a1a; text-align: center; margin-top: 15px;">
+            <i class="fas fa-check-circle" style="margin-right: 8px;"></i> Message sent successfully!
+        </p>
+
+      </form>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Testimonial Section -->
+<section class="testimonial-section" id="testimonials">
+  <div class="container testimonial-container">
+    <h2 class="section-title">
+      What Our Clients Say
+    </h2>
+    <p class="section-description">Hear directly from shoppers about their experience with our products</p>
+
+    <div id="testimonial-slider" class="testimonial-slider">
+      <div class="testimonial active">
+        <div class="testimonial-content">
+          <div class="testimonial-icon">
+            <i class="fa fa-quote-left"></i>
+          </div>
+          <p class="description">
+            “Customer service was very helpful and responsive. I will definitely shop here again.”
+          </p>
+        </div>
+        <h3 class="title">Omar Hassan</h3>
+      </div>
+
+      <div class="testimonial">
+        <div class="testimonial-content">
+          <div class="testimonial-icon">
+            <i class="fa fa-quote-left"></i>
+          </div>
+          <p class="description">
+            “Great shopping experience! The products arrived on time and exactly as described. Highly recommended.”
+          </p>
+        </div>
+        <h3 class="title">Amina Khaled</h3>
+      </div>
+
+      <div class="testimonial">
+        <div class="testimonial-content">
+          <div class="testimonial-icon">
+            <i class="fa fa-quote-left"></i>
+          </div>
+          <p class="description">
+            “The website is easy to use, and the checkout process was smooth. Loved the fast delivery!”
+          </p>
+        </div>
+        <h3 class="title">Layla Saeed</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="container footer-container">
+    <div class="footer-column">
+      <h3 class="footer-logo">PixelMarket</h3>
+      <p class="footer-description">
+        Your go-to store for the latest in electronics. Quality, affordability, and fast delivery all in one place.
+      </p>
+    </div>
+
+    <div class="footer-column">
+      <h4 class="footer-title">Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="index.html" target="_blank">Home</a></li>
+        <li><a href="index.html#products" target="_blank">Products</a></li>
+        <li><a href="about-contact.html">About Us</a></li>
+        <li><a href="#contact-us">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4 class="footer-title">My Account</h4>
+      <ul class="footer-links">
+        <li><a href="account.html" target="_blank">Sign In</a></li>
+        <li><a href="#">My Cart</a></li>
+        <li><a href="#">Wishlist</a></li>
+        <li><a href="#">Orders</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4 class="footer-title">Contact</h4>
+    <ul class="footer-contact">
+      <li><i class="fas fa-envelope"></i> Email: AhmedAshrafHadid74</li>
+      <li><i class="fas fa-phone-alt"></i> Phone: +20 102 343 0002</li>
+      <li><i class="fas fa-map-marker-alt"></i> Address: Faisel Street, Giza, Egypt</li>
+    </ul>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Ahmed Ashraf. All rights reserved.</p>
+  </div>
+</footer>
+
+        <script src="./main.js"></script>
+</body>
+</html>

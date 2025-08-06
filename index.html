@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelMarket</title>  
+
+   
+
+<link rel="shortcut icon" href="./assets/PM LOGO.jpg" type="image/x-icon">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@400;600;700&display=swap" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<link rel="stylesheet" href="./style.css">
+
+
+</head>
+<body>
+ 
+
+    
+<!-- Header -->
+<header>
+  <div class="container header-container" id="home">
+    <div class="logo"><strong>PixelMarket</strong></div>
+
+
+    <!-- Hamburger menu button -->
+    <div class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation" tabindex="0">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav class="Center-nav" id="navMenu">
+      <a href="#" class="active">Home</a>
+      <a href="#products">Products</a>
+      <a href="about-contact.html" target="_blank">About Us</a>
+      <a href="about-contact.html#contact-us" target="_blank"">Contact</a>
+      <a href="account.html" target="_blank">My Account</a>
+      <a href="#" class="buy-btn" >Buy Now</a>
+      <a href="#" class="cart-btn">Cart </a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#" class="buy-btn"><i class="fas fa-heart"></i> Favorites</a>
+      <a href="#" class="cart-btn">
+        <i class="fas fa-shopping-cart"></i> Cart
+      </a>
+    </div>
+  </div>
+</header>
+
+
+<!-- Hero Section -->
+<section class="hero-section py-5 ">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-6 text-center text-md-start">
+
+                <h1 class="hero-title">Exclusive Deals on the Hottest and Most Popular Tech Products!</h1>
+                <p class="hero-subtitle">Discover unbeatable deals on the latest electronics - from gaming consoles and
+                    laptops to smart accessories. Limited time offers you won’t want to miss!</p>
+                <a href="#" class="btn buy-btn hero-btn mt-3">Shop Now</a>
+            </div>
+
+            <!-- Hero Image -->
+            <div class="col-md-6 text-center p-0">
+                <div class="hero-image-slider">
+                    <img src="./assets/IOS Photo.png" class="hero-image-main active" alt="Slide 3">
+                    <img src="./assets/HeadPhone Photo.png" class="hero-image-main " alt="Slide 1">
+                    <img src="./assets/PS5 Photo.png" class="hero-image-main" alt="Slide 2">
+                </div>
+            </div>
+
+    
+  </div>
+</section>
+
+
+<!-- Products Section -->
+<section class="products-section py-5">
+  <div class="container">
+
+    <div class="text-center mb-4" id="products">
+      <h2 class="section-title">Our Featured Products</h2>
+      <p class="section-subtitle">Explore our wide range of premium tech gadgets</p>
+    </div>
+
+    <!-- Filter Tabs -->
+<div class="filter-buttons">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="phone">Phones</button>
+  <button class="filter-btn" data-filter="headphone">Headphones</button>
+  <button class="filter-btn" data-filter="console">Consoles</button>
+  <button class="filter-btn" data-filter="laptop">Laptops</button>
+  <button class="filter-btn" data-filter="accessory">Accessories</button>
+</div>
+
+
+<!-- Product Cards Grid -->
+<div class="row" id="productGrid">
+
+
+  <!--Product 1-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="phone">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+
+  <img src="./assets/products/IOS Photo.png" alt="Apple iPhone 16 Pro Max (256 GB) - Black Titanium " class="product-image" />
+
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>Apple iPhone 16 Pro Max (256 GB) - Black Titanium </h3>
+        <p class="desc">With Face ID | Tax Paid | 2 Years Official Warranty</p>
+        
+
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             93,200 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        
+
+        <button class="AddToCard-btn">Add to Cart</button>
+
+      </div>
+    </div>
+  </div>
+
+  <!--Product 2-->
+   <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="headphone">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+
+  <img src="./assets/products/HeadPhone JBL 720 BT.png" alt="HeadPhone JBL 720 BT" class="product-image" />
+
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>JBL Headphone, Tune 720BT (Black)</h3>
+        <p class="desc"> Bluetooth Headphone | 1 Year Official Warranty</p>
+        
+
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             2,260 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        
+
+        <button class="AddToCard-btn">Add to Cart</button>
+
+      </div>
+    </div>
+  </div> 
+  
+  <!--Product 3-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="laptop">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+
+  <img src="./assets/products/ROG Zephyrus G16 (2025) GU605.png" alt="ROG Zephyrus G16 (2025) GU605" class="product-image" />
+
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>ROG Zephyrus G16 (2025) GU605 </h3>
+        <p class="desc">RTX 4070 | 8GB GDDR6 16.0-inch 2.5K | 2 Years Official Warranty</p>
+        
+
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             99,999 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        
+
+        <button class="AddToCard-btn">Add to Cart</button>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!--Product 4-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="console">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/PS5 Controller Black.png" alt="PS5 Controller Black" class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>Sony DualSense Wireless Controller for PS5 - Black </h3>
+        <p class="desc">Black Wireless Controller for PS5 | 2 Year Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             5,300 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        
+        <button class="AddToCard-btn">Add to Cart</button>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!--Product 5-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="phone">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/IOS 16 Pro Max.png" alt="Apple iPhone 16 Pro (256 GB) - Desert Titanium " class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>Apple iPhone 16 Pro (256 GB) - Desert Titanium </h3>
+        <p class="desc">with Face ID | Tax Paid | 2 Years Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             70,299 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        
+        <button class="OutOfTheStock-btn">Out of the stock</button>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!--Product 6-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="headphone">
+    <div class="card product-card-custom">
+<div class="card-img">
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/HeadPhone Photo.png" alt="wireless headphone sodo sd-1004 - Black" class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>wireless headphone sodo sd-1004 - Black </h3>
+        <p class="desc">wireless headphone - Black | 6 Months Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             360 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        
+        <button class="AddToCard-btn">Add to Cart</button>
+
+      </div>
+    </div>
+  </div>
+
+
+
+  <!--Pdroduct 7-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="laptop">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/ROG Strix G16 (2025).png" alt="ROG Strix G16 (2025) " class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>ASUS ROG Strix G16 (2024) Gaming </h3>
+        <p class="desc">RTX 4060, i7-13650HX, 16GB DDR5, 1TB SSD | 3 Years Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             77,999 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        
+        <button class="OutOfTheStock-btn">Out of the stock</button>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!--Pdroduct 8-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="phone">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/oppo-a5-pro-brown.png" alt= "oppo-a5-pro-brown " class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>OPPO A5 Pro 4G 256GB 8GB Mocha Brown </h3>
+        <p class="desc">OPPO A5 Pro 4G 256GB 8GB Mocha Brown | 1 Year Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             11,967 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        
+        <button class="AddToCard-btn">Add to Cart</button>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!--Pdroduct 9-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="console">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/PS5 Black.png" alt= "PS5 Black " class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>PS5 Console Covers - Midnight Black </h3>
+        <p class="desc">PS5 Console Covers - Midnight Gold | 2 Months Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             876 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+        </div>
+        
+        <button class="AddToCard-btn">Add to Cart</button>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!--Pdroduct 10-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="console">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/PS5 White.png" alt= "PS5 White " class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>PlayStation 5 Slim Console (International Version) </h3>
+        <p class="desc"> Digital Edition With Controller | 1 Year Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             28.800 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+
+          </div>
+        </div>
+        
+        <button class="AddToCard-btn">Add to Cart</button>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!--Pdroduct 11-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="phone">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/Samsung-galaxy-a55.png" alt= "Samsung-galaxy-a55 " class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>Samsung Galaxy A55 5G, Android Smartphone </h3>
+        <p class="desc">8GB RAM, 128GB Storage | 3 Year Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             19,850 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+
+          </div>
+        </div>
+        
+        <button class="AddToCard-btn">Add to Cart</button>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!--Pdroduct 12-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="headphone">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/AirPods Pro Max.png" alt= "AirPods Pro Max " class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>Apple AirPods Max Wireless Headphones</h3>
+        <p class="desc">Active Noise Cancelling at Pro Level , 3D Audio | 2 Year Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             30,950 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+
+          </div>
+        </div>
+        
+        <button class="OutOfTheStock-btn">Out of the stock</button>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!--Pdroduct 13-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="phone">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/REALME-C75-2.png" alt= "REALME-C75 " class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>realme C75 4G Smartphone </h3>
+        <p class="desc">256 GB, 5828 mAh Long-lasting Battery, Tempered Glass Protection | 1 Year Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             11,560 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+
+          </div>
+        </div>
+        
+        <button class="AddToCard-btn">Add to Cart</button>
+
+      </div>
+    </div>
+  </div>
+
+
+    <!--Pdroduct 14-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="headphone">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/Airpods Pro.png" alt= "AirPods Pro " class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>Air Pods Pro 2 – Custom Black</h3>
+        <p class="desc">Active Noise Cancellation | 6 Months Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             750 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+
+          </div>
+        </div>
+        
+        <button class="AddToCard-btn">Add to Cart</button>
+
+      </div>
+    </div>
+  </div>
+
+
+    <!--Pdroduct 15-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="console">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/PS5 Controller White.png" alt= "PS5 Controller White " class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>Sony DualSense Wireless Controller for PS5 </h3>
+        <p class="desc"> White Wireless Controller for PS5 | 2 Year Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             4,495 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+
+          </div>
+        </div>
+        
+        <button class="AddToCard-btn">Add to Cart</button>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!--Pdroduct 16-->
+  <div class="col-12 col-sm-6 col-md-3 mb-4 product-card" data-category="accessory">
+    <div class="card product-card-custom">
+<div class="card-img">
+
+  <div class="image-loader">
+    <i class="fas fa-spinner fa-spin"></i>
+  </div>
+
+  <img src="./assets/products/Fan Laptop Ergostand.png" alt= "Fan Laptop Ergostand " class="product-image" />
+
+  <button class="fav-btn" aria-label="Add to favorites"><i class="far fa-heart"></i></button>
+</div>
+
+      <div class="card-body">
+        <h3>Laptop Fan Ergostand Color ZR650 for Laptop</h3>
+        <p class="desc">Laptop Fan for Laptop and Notebook - Blue | 3 Months Official Warranty</p>
+        
+        <div class="price-add">
+          <p class="price">
+            <i class="fas fa-tags discount-icon" aria-label="Discount icon"></i>
+             500 <span class="EGP ">EGP</span>
+          </p>
+          <div class="rating" aria-label="Product rating 5 stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+
+          </div>
+        </div>
+        
+        <button class="OutOfTheStock-btn">Out of the stock</button>
+
+      </div>
+    </div>
+  </div>
+
+
+</div>
+
+
+</section>
+
+
+
+<!-- Testimonial Section -->
+<section class="testimonial-section" id="testimonials">
+  <div class="container testimonial-container">
+    <h2 class="section-title">
+      What Our Clients Say
+    </h2>
+    <p class="section-description">Hear directly from shoppers about their experience with our products</p>
+
+    <div id="testimonial-slider" class="testimonial-slider">
+      <div class="testimonial active">
+        <div class="testimonial-content">
+          <div class="testimonial-icon">
+            <i class="fa fa-quote-left"></i>
+          </div>
+          <p class="description">
+            “Customer service was very helpful and responsive. I will definitely shop here again.”
+          </p>
+        </div>
+        <h3 class="title">Omar Hassan</h3>
+      </div>
+
+      <div class="testimonial">
+        <div class="testimonial-content">
+          <div class="testimonial-icon">
+            <i class="fa fa-quote-left"></i>
+          </div>
+          <p class="description">
+            “Great shopping experience! The products arrived on time and exactly as described. Highly recommended.”
+          </p>
+        </div>
+        <h3 class="title">Amina Khaled</h3>
+      </div>
+
+      <div class="testimonial">
+        <div class="testimonial-content">
+          <div class="testimonial-icon">
+            <i class="fa fa-quote-left"></i>
+          </div>
+          <p class="description">
+            “The website is easy to use, and the checkout process was smooth. Loved the fast delivery!”
+          </p>
+        </div>
+        <h3 class="title">Layla Saeed</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="container footer-container">
+    <div class="footer-column">
+      <h3 class="footer-logo">PixelMarket</h3>
+      <p class="footer-description">
+        Your go-to store for the latest in electronics. Quality, affordability, and fast delivery all in one place.
+      </p>
+    </div>
+
+    <div class="footer-column">
+      <h4 class="footer-title">Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="about-contact.html">About Us</a></li>
+        <li><a href="about-contact.html#contact-us" target="_blank">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4 class="footer-title">My Account</h4>
+      <ul class="footer-links">
+        <li><a href="account.html" target="_blank">Sign In</a></li>
+        <li><a href="#">My Cart</a></li>
+        <li><a href="#">Wishlist</a></li>
+        <li><a href="#">Orders</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4 class="footer-title">Contact</h4>
+    <ul class="footer-contact">
+      <li><i class="fas fa-envelope"></i> Email: AhmedAshrafHadid74</li>
+      <li><i class="fas fa-phone-alt"></i> Phone: +20 102 343 0002</li>
+      <li><i class="fas fa-map-marker-alt"></i> Address: Faisel Street, Giza, Egypt</li>
+    </ul>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Ahmed Ashraf. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+
+    <script src="./main.js"></script>
+</body>
+</html>
